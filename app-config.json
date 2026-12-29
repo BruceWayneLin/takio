@@ -1,15 +1,15 @@
 {
   "minimumVersion": "1.0.1",
-  "latestVersion": "1.2",
+  "latestVersion": "1.3",
   "appStoreURL": "https://apps.apple.com/app/id6839071470",
   "message": {
-    "zh-Hant": "1.2 上線：N3 單字與文法教學卡、英文 A1–A2 教學卡，測驗也能回上一題了。",
-    "zh-Hans": "1.2 上线：N3 单词与语法教学卡、英语 A1–A2 教学卡，测验也能回上一题了。",
-    "en": "1.2 is here: N3 word and grammar lesson cards, English A1–A2 lesson cards, and quizzes now let you go back a question.",
-    "ja": "1.2 公開：N3 の単語・文法の解説カード、英語 A1–A2 の解説カードを追加。テストで前の問題に戻れるようになりました。",
-    "ko": "1.2 출시: N3 단어·문법 학습 카드, 영어 A1–A2 학습 카드 추가. 퀴즈에서 이전 문제로 돌아갈 수 있어요.",
-    "th": "เวอร์ชัน 1.2 มาแล้ว: การ์ดสอนคำศัพท์และไวยากรณ์ N3 การ์ดสอนภาษาอังกฤษ A1–A2 และย้อนกลับข้อก่อนหน้าในแบบทดสอบได้แล้ว",
-    "vi": "Phiên bản 1.2: thẻ bài học từ vựng và ngữ pháp N3, thẻ bài học tiếng Anh A1–A2, và giờ đây có thể quay lại câu trước trong bài kiểm tra.",
-    "id": "Versi 1.2 hadir: kartu pelajaran kosakata dan tata bahasa N3, kartu pelajaran bahasa Inggris A1–A2, dan kini kuis bisa kembali ke soal sebelumnya."
+    "zh-Hant": "1.3 上線：新增 N1、N2、N3 單字與 N1、N2 文法，N3 教學卡增加到 2,319 張。",
+    "zh-Hans": "1.3 上线：新增 N1、N2、N3 单词与 N1、N2 语法，N3 教学卡增加到 2,319 张。",
+    "en": "1.3 is here: new N1, N2 and N3 words, new N1 and N2 grammar, and 2,319 N3 lesson cards.",
+    "ja": "1.3 公開：N1・N2・N3 の単語と N1・N2 の文法を追加。N3 の解説カードは 2,319 枚になりました。",
+    "ko": "1.3 출시: N1·N2·N3 단어와 N1·N2 문법 추가, N3 학습 카드가 2,319장으로 늘었어요.",
+    "th": "เวอร์ชัน 1.3 มาแล้ว: เพิ่มคำศัพท์ N1, N2, N3 และไวยากรณ์ N1, N2 พร้อมการ์ดสอน N3 รวม 2,319 ใบ",
+    "vi": "Phiên bản 1.3: thêm từ vựng N1, N2, N3 và ngữ pháp N1, N2, cùng 2.319 thẻ bài học N3.",
+    "id": "Versi 1.3 hadir: kosakata N1, N2, N3 dan tata bahasa N1, N2 baru, serta 2.319 kartu pelajaran N3."
   }
 }
