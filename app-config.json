@@ -1,15 +1,15 @@
 {
   "minimumVersion": "1.0.1",
-  "latestVersion": "1.3",
+  "latestVersion": "1.4",
   "appStoreURL": "https://apps.apple.com/app/id6839071470",
   "message": {
-    "zh-Hant": "1.3 上線：新增 N1、N2、N3 單字與 N1、N2 文法，N3 教學卡增加到 2,319 張。",
-    "zh-Hans": "1.3 上线：新增 N1、N2、N3 单词与 N1、N2 语法，N3 教学卡增加到 2,319 张。",
-    "en": "1.3 is here: new N1, N2 and N3 words, new N1 and N2 grammar, and 2,319 N3 lesson cards.",
-    "ja": "1.3 公開：N1・N2・N3 の単語と N1・N2 の文法を追加。N3 の解説カードは 2,319 枚になりました。",
-    "ko": "1.3 출시: N1·N2·N3 단어와 N1·N2 문법 추가, N3 학습 카드가 2,319장으로 늘었어요.",
-    "th": "เวอร์ชัน 1.3 มาแล้ว: เพิ่มคำศัพท์ N1, N2, N3 และไวยากรณ์ N1, N2 พร้อมการ์ดสอน N3 รวม 2,319 ใบ",
-    "vi": "Phiên bản 1.3: thêm từ vựng N1, N2, N3 và ngữ pháp N1, N2, cùng 2.319 thẻ bài học N3.",
-    "id": "Versi 1.3 hadir: kosakata N1, N2, N3 dan tata bahasa N1, N2 baru, serta 2.319 kartu pelajaran N3."
+    "zh-Hant": "1.4 上線：新增「今日課程」每天新單字、新文法和閱讀，「複習本」自動收集答錯和加星號的內容，還有 30 堂 N3/N2/N1 日語課程。",
+    "zh-Hans": "1.4 上线：新增“今日课程”每天新单词、新语法和阅读，“复习本”自动收集答错和加星号的内容，还有 30 堂 N3/N2/N1 日语课程。",
+    "en": "1.4 is here: Today's Lesson brings new words, grammar and reading every day, the Review Book collects what you got wrong or starred, and there are 30 new N3/N2/N1 Japanese lessons.",
+    "ja": "1.4 公開：毎日新しい単語・文法・読み物が届く「今日のレッスン」、間違えた問題や星を付けた項目が集まる「復習ノート」、N3・N2・N1 の日本語コース 30 課を追加しました。",
+    "ko": "1.4 출시: 매일 새 단어·문법·읽기를 주는 '오늘의 수업', 틀린 문제와 별표한 항목을 모으는 '복습 노트', N3·N2·N1 일본어 코스 30과가 추가됐어요.",
+    "th": "เวอร์ชัน 1.4 มาแล้ว: \"บทเรียนวันนี้\" มีคำศัพท์ ไวยากรณ์ และบทอ่านใหม่ทุกวัน \"สมุดทบทวน\" เก็บข้อที่ตอบผิดและรายการที่ติดดาว พร้อมคอร์สภาษาญี่ปุ่น N3/N2/N1 ใหม่ 30 บท",
+    "vi": "Phiên bản 1.4: \"Bài học hôm nay\" mang đến từ mới, ngữ pháp và bài đọc mỗi ngày, \"Sổ ôn tập\" lưu câu sai và mục đã gắn sao, cùng 30 bài học tiếng Nhật N3/N2/N1 mới.",
+    "id": "Versi 1.4 hadir: Pelajaran Hari Ini dengan kosakata, tata bahasa, dan bacaan baru setiap hari, Buku Ulasan yang menyimpan jawaban salah dan item berbintang, serta 30 pelajaran bahasa Jepang N3/N2/N1 baru."
   }
 }
